@@ -2,16 +2,16 @@ PDX Bus has a URL scheme that can be used to launch the app and do different thi
 
 # Arrivals for a single stop
 
-pdxbus://<stop id>
+pdxbus://\<stop id\>
 * <stop id> is a number
 * e.g. pdxbus://365
 
 # Open a named bookmark
-pdxbus://bookmark=<exact bookmark name>
+pdxbus://bookmark=\<exact bookmark name\>
 * e.g. pdxbus://bookmark=Downtown to home
 
 # Open a bookmark by number
-pdxbus://bookmarknumer=<number>
+pdxbus://bookmarknumer=\<number\>
 * Counting starting at 1 from the list of bookmarks
 
 # Open trip planner
@@ -27,9 +27,9 @@ pdxbus://qrcode
 pdxbus://nearby
 
 # Find nearly stops (advanced!)
-pdxbus://nearby&show=<show>&distance=<distance>&mode=<mode> 
+pdxbus://nearby&show=\<show\>&distance=\<distance\>&mode=\<mode\> 
 
-* <show> can be 'maps', 'routes' or 'arrivals'
-* <distance> can be 'closest', '0.5', '1', or '3'
-* <mode> can be 'bus', 'train' or 'both'.
+* \<show\> can be 'maps', 'routes' or 'arrivals'
+* \<distance\> can be 'closest', '0.5', '1', or '3'
+* \<mode\> can be 'bus', 'train' or 'both'.
 
