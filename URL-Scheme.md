@@ -12,6 +12,7 @@ pdxbus://bookmark=\<exact bookmark name\>
 
 # Open a bookmark by number
 pdxbus://bookmarknumer=\<number\>
+* e.g. pdxbus://bookmarknumber=1
 * Counting starting at 1 from the list of bookmarks
 
 # Open trip planner
