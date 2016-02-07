@@ -34,3 +34,7 @@ pdxbus://nearby&show=\<show\>&distance=\<distance\>&mode=\<mode\>
 * \<distance\> can be 'closest', '0.5', '1', or '3'
 * \<mode\> can be 'bus', 'train' or 'both'.
 
+# Trip Planner (advanced)
+e.g. pdxbusroute://route?from_lon=-122.991022&from_lat=45.522204&from_name=Street%20Name%20A&to_lon=-122.623079752618&to_lat=45.5119594841567&to_name=Street%20Name%20B
+
+All 6 arguments must be present in any order.
